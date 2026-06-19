@@ -1,0 +1,51 @@
+Dossier,Prédiction_Neurones,Décision_Unifiée,Trace_Explicable_XAI
+dos_01,FRAUDEUR_PROBABLE,SUSPENDU (Alerte Risque Neuronal Haute),Alerte déclenchée par classification comportementale amont (PyTorch). En attente d'audit.
+dos_02,FRAUDEUR_PROBABLE,SUSPENDU (Alerte Risque Neuronal Haute),Alerte déclenchée par classification comportementale amont (PyTorch). En attente d'audit.
+dos_03,FRAUDEUR_PROBABLE,SUSPENDU (Alerte Risque Neuronal Haute),Alerte déclenchée par classification comportementale amont (PyTorch). En attente d'audit.
+dos_04,FRAUDEUR_PROBABLE,SUSPENDU (Alerte Risque Neuronal Haute),Alerte déclenchée par classification comportementale amont (PyTorch). En attente d'audit.
+dos_05,FRAUDEUR_PROBABLE,SUSPENDU (Alerte Risque Neuronal Haute),Alerte déclenchée par classification comportementale amont (PyTorch). En attente d'audit.
+dos_06,FRAUDEUR_PROBABLE,SUSPENDU (Alerte Risque Neuronal Haute),Alerte déclenchée par classification comportementale amont (PyTorch). En attente d'audit.
+dos_07,FRAUDEUR_PROBABLE,SUSPENDU (Alerte Risque Neuronal Haute),Alerte déclenchée par classification comportementale amont (PyTorch). En attente d'audit.
+dos_08,FRAUDEUR_PROBABLE,SUSPENDU (Alerte Risque Neuronal Haute),Alerte déclenchée par classification comportementale amont (PyTorch). En attente d'audit.
+dos_09,FRAUDEUR_PROBABLE,SUSPENDU (Alerte Risque Neuronal Haute),Alerte déclenchée par classification comportementale amont (PyTorch). En attente d'audit.
+dos_10,FRAUDEUR_PROBABLE,SUSPENDU (Alerte Risque Neuronal Haute),Alerte déclenchée par classification comportementale amont (PyTorch). En attente d'audit.
+dos_11,FRAUDEUR_PROBABLE,SUSPENDU (Alerte Risque Neuronal Haute),Alerte déclenchée par classification comportementale amont (PyTorch). En attente d'audit.
+dos_12,FRAUDEUR_PROBABLE,SUSPENDU (Alerte Risque Neuronal Haute),Alerte déclenchée par classification comportementale amont (PyTorch). En attente d'audit.
+dos_13,FRAUDEUR_PROBABLE,SUSPENDU (Alerte Risque Neuronal Haute),Alerte déclenchée par classification comportementale amont (PyTorch). En attente d'audit.
+dos_14,FRAUDEUR_PROBABLE,SUSPENDU (Alerte Risque Neuronal Haute),Alerte déclenchée par classification comportementale amont (PyTorch). En attente d'audit.
+dos_15,FRAUDEUR_PROBABLE,SUSPENDU (Alerte Risque Neuronal Haute),Alerte déclenchée par classification comportementale amont (PyTorch). En attente d'audit.
+dos_16,FRAUDEUR_PROBABLE,SUSPENDU (Alerte Risque Neuronal Haute),Alerte déclenchée par classification comportementale amont (PyTorch). En attente d'audit.
+dos_17,FRAUDEUR_PROBABLE,SUSPENDU (Alerte Risque Neuronal Haute),Alerte déclenchée par classification comportementale amont (PyTorch). En attente d'audit.
+dos_18,FRAUDEUR_PROBABLE,SUSPENDU (Alerte Risque Neuronal Haute),Alerte déclenchée par classification comportementale amont (PyTorch). En attente d'audit.
+dos_19,FRAUDEUR_PROBABLE,SUSPENDU (Alerte Risque Neuronal Haute),Alerte déclenchée par classification comportementale amont (PyTorch). En attente d'audit.
+dos_20,FRAUDEUR_PROBABLE,SUSPENDU (Alerte Risque Neuronal Haute),Alerte déclenchée par classification comportementale amont (PyTorch). En attente d'audit.
+dos_21,FRAUDEUR_PROBABLE,SUSPENDU (Alerte Risque Neuronal Haute),Alerte déclenchée par classification comportementale amont (PyTorch). En attente d'audit.
+dos_22,FRAUDEUR_PROBABLE,SUSPENDU (Alerte Risque Neuronal Haute),Alerte déclenchée par classification comportementale amont (PyTorch). En attente d'audit.
+dos_23,FRAUDEUR_PROBABLE,SUSPENDU (Alerte Risque Neuronal Haute),Alerte déclenchée par classification comportementale amont (PyTorch). En attente d'audit.
+dos_24,FRAUDEUR_PROBABLE,SUSPENDU (Alerte Risque Neuronal Haute),Alerte déclenchée par classification comportementale amont (PyTorch). En attente d'audit.
+dos_25,FRAUDEUR_PROBABLE,SUSPENDU (Alerte Risque Neuronal Haute),Alerte déclenchée par classification comportementale amont (PyTorch). En attente d'audit.
+dos_26,FRAUDEUR_PROBABLE,SUSPENDU (Alerte Risque Neuronal Haute),Alerte déclenchée par classification comportementale amont (PyTorch). En attente d'audit.
+dos_27,FRAUDEUR_PROBABLE,SUSPENDU (Alerte Risque Neuronal Haute),Alerte déclenchée par classification comportementale amont (PyTorch). En attente d'audit.
+dos_28,FRAUDEUR_PROBABLE,SUSPENDU (Alerte Risque Neuronal Haute),Alerte déclenchée par classification comportementale amont (PyTorch). En attente d'audit.
+dos_29,FRAUDEUR_PROBABLE,SUSPENDU (Alerte Risque Neuronal Haute),Alerte déclenchée par classification comportementale amont (PyTorch). En attente d'audit.
+dos_30,FRAUDEUR_PROBABLE,SUSPENDU (Alerte Risque Neuronal Haute),Alerte déclenchée par classification comportementale amont (PyTorch). En attente d'audit.
+dos_31,FRAUDEUR_PROBABLE,SUSPENDU (Alerte Risque Neuronal Haute),Alerte déclenchée par classification comportementale amont (PyTorch). En attente d'audit.
+dos_32,FRAUDEUR_PROBABLE,SUSPENDU (Alerte Risque Neuronal Haute),Alerte déclenchée par classification comportementale amont (PyTorch). En attente d'audit.
+dos_33,FRAUDEUR_PROBABLE,SUSPENDU (Alerte Risque Neuronal Haute),Alerte déclenchée par classification comportementale amont (PyTorch). En attente d'audit.
+dos_34,FRAUDEUR_PROBABLE,SUSPENDU (Alerte Risque Neuronal Haute),Alerte déclenchée par classification comportementale amont (PyTorch). En attente d'audit.
+dos_35,FRAUDEUR_PROBABLE,SUSPENDU (Alerte Risque Neuronal Haute),Alerte déclenchée par classification comportementale amont (PyTorch). En attente d'audit.
+dos_36,FRAUDEUR_PROBABLE,REJETÉ / ALERTE FRAUDE,ALERTE [Accaparement] : Le citoyen (dos_36) viole la limite légale en détenant au moins 4 parcelles urbaines.
+dos_37,FRAUDEUR_PROBABLE,REJETÉ / ALERTE FRAUDE,ALERTE [Accaparement] : Le citoyen (dos_37) viole la limite légale en détenant au moins 4 parcelles urbaines.
+dos_38,FRAUDEUR_PROBABLE,REJETÉ / ALERTE FRAUDE,ALERTE [Accaparement] : Le citoyen (dos_38) viole la limite légale en détenant au moins 4 parcelles urbaines.
+dos_39,FRAUDEUR_PROBABLE,REJETÉ / ALERTE FRAUDE,ALERTE [Accaparement] : Le citoyen (dos_39) viole la limite légale en détenant au moins 4 parcelles urbaines.
+dos_40,FRAUDEUR_PROBABLE,REJETÉ / ALERTE FRAUDE,ALERTE [Accaparement] : Le citoyen (dos_40) viole la limite légale en détenant au moins 4 parcelles urbaines.
+dos_41,FRAUDEUR_PROBABLE,SUSPENDU (Alerte Risque Neuronal Haute),Alerte déclenchée par classification comportementale amont (PyTorch). En attente d'audit.
+dos_42,FRAUDEUR_PROBABLE,SUSPENDU (Alerte Risque Neuronal Haute),Alerte déclenchée par classification comportementale amont (PyTorch). En attente d'audit.
+dos_43,FRAUDEUR_PROBABLE,SUSPENDU (Alerte Risque Neuronal Haute),Alerte déclenchée par classification comportementale amont (PyTorch). En attente d'audit.
+dos_44,FRAUDEUR_PROBABLE,SUSPENDU (Alerte Risque Neuronal Haute),Alerte déclenchée par classification comportementale amont (PyTorch). En attente d'audit.
+dos_45,FRAUDEUR_PROBABLE,SUSPENDU (Alerte Risque Neuronal Haute),Alerte déclenchée par classification comportementale amont (PyTorch). En attente d'audit.
+dos_46,FRAUDEUR_PROBABLE,SUSPENDU (Alerte Risque Neuronal Haute),Alerte déclenchée par classification comportementale amont (PyTorch). En attente d'audit.
+dos_47,FRAUDEUR_PROBABLE,SUSPENDU (Alerte Risque Neuronal Haute),Alerte déclenchée par classification comportementale amont (PyTorch). En attente d'audit.
+dos_48,FRAUDEUR_PROBABLE,SUSPENDU (Alerte Risque Neuronal Haute),Alerte déclenchée par classification comportementale amont (PyTorch). En attente d'audit.
+dos_49,FRAUDEUR_PROBABLE,SUSPENDU (Alerte Risque Neuronal Haute),Alerte déclenchée par classification comportementale amont (PyTorch). En attente d'audit.
+dos_50,FRAUDEUR_PROBABLE,REJETÉ / ALERTE FRAUDE,ALERTE [Accaparement] : Le citoyen (dos_50) viole la limite légale en détenant au moins 4 parcelles urbaines.

@@ -1,0 +1,26 @@
+digraph LandGuard_DL {
+    fontname="Helvetica,Arial,sans-serif"
+    node [fontname="Helvetica,Arial,sans-serif", shape=box, style=filled, fillcolor=lightblue1]
+    edge [fontname="Helvetica,Arial,sans-serif", fontsize=10]
+
+    // Concepts Principaux
+    node [fillcolor=lightgrey, style=bold] Acteur; Parcelle; Affectation; Dossier; LienSocial;
+    
+    // Sous-concepts Acteurs
+    node [fillcolor=palegreen, style=filled] Citoyen; AgentPublic; Promoteur; Notaire;
+    Citoyen -> Acteur [label="⊑", arrowhead=empty];
+    AgentPublic -> Acteur [label="⊑", arrowhead=empty];
+    Promoteur -> Acteur [label="⊑", arrowhead=empty];
+    Notaire -> Acteur [label="⊑", arrowhead=empty];
+
+    // Sous-concepts Parcelles
+    node [fillcolor=khaki1] ParcelleUrbaine; ParcelleRurale;
+    ParcelleUrbaine -> Parcelle [label="⊑", arrowhead=empty];
+    ParcelleRurale -> Parcelle [label="⊑", arrowhead=empty];
+
+    // Relations (Rôles)
+    Acteur -> Parcelle [label="possede", color=red, style=dashed];
+    AgentPublic -> Dossier [label="traite", color=blue, style=dashed];
+    Acteur -> Affectation [label="beneficiaire", color=darkgreen, style=dashed];
+    Acteur -> Acteur [label="lienFamilial / vendA", color=purple];
+}

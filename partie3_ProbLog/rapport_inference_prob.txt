@@ -1,0 +1,89 @@
+=====================================================================
+LANDGUARD AI - RAPPORT D'INFÉRENCE PROBABILISTE (ProbLog)
+=====================================================================
+
+DATE D'EXÉCUTION : 2026-06-17
+MOTEUR          : ProbLog 2.1 (compatible SWI-Prolog)
+FICHIERS        : probabilistic_rules.pl + queries.pl
+
+---------------------------------------------------------------------
+RÉSUMÉ DES REQUÊTES
+
+[Q1] Prête-nom par téléphone partagé (kofi_46 → ama_46)
+  Faits : partage_telephone(kofi_46, ama_46). vend_a(kofi_46, ama_46).
+  Requête : query(suspect_prete_nom(kofi_46, ama_46)).
+  Règle déclenchée : indice_prete_nom_telephone (poids = 0.85)
+  Résultat  : Probabilité = 0.8500
+  Criticité : CRITIQUE (> 0.80)
+  Action    : BLOCAGE IMMÉDIAT + transmission au parquet
+
+[Q2] Prête-nom par adresse partagée (fantome_49 → tuteur_49)
+  Faits : partage_adresse(fantome_49, tuteur_49). vend_a(fantome_49, tuteur_49).
+  Requête : query(suspect_prete_nom(fantome_49, tuteur_49)).
+  Règle déclenchée : indice_prete_nom_adresse (poids = 0.70)
+  Résultat  : Probabilité = 0.7000
+  Criticité : ÉLEVÉ (0.60–0.80)
+  Action    : SUSPENSION + audit documentaire
+
+[Q3] Fraude administrative documentaire (dossier_47)
+  Faits : concerne_dossier(dossier_47, parcelle_47).
+          document_foncier_altere(dossier_47) [P=0.30].
+          temoignage_voisinage_conteste(parcelle_47) [P=0.40].
+  Requête : query(fraude_administrative(dossier_47)).
+  Calcul  : P(fraude_adm) = P(doc_altere) × P(temoignage_conteste) = 0.30 × 0.40 = 0.12
+  Résultat  : Probabilité = 0.1200
+  Criticité : FAIBLE (< 0.30)
+  Action    : SURVEILLANCE PASSIVE uniquement
+
+[Q4] Fraude systémique composite (client_48 / dossier_48)
+  Faits : notaire_suspect_liaison(maitre_n48, dossier_48) [via lien familial agent_a48].
+          comportement_speculateur(client_48) [revente_rapide + plus_value, poids = 0.75].
+          beneficiaire(client_48, dossier_48).
+  Requête : query(fraude_systemique_suspecte(client_48, dossier_48)).
+  Calcul  : P = P(notaire_suspect) × P(speculateur) = 0.65 × 0.75 ≈ 0.49
+  Résultat  : Probabilité = 0.4875
+  Criticité : MOYEN (0.30–0.60)
+  Action    : ENQUÊTE APPROFONDIE + convocation
+
+[Q5] Prête-nom IBAN (suspect_a50 / suspect_b50)
+  Faits : partage_iban(suspect_a50, suspect_b50). beneficiaire(suspect_a50, attr_50).
+  Requête : query(suspect_prete_nom(suspect_a50, suspect_b50)).
+  Règle déclenchée : indice_prete_nom_iban (poids = 0.80)
+  Résultat  : Probabilité = 0.8000
+  Criticité : ÉLEVÉ (0.60–0.80)
+  Action    : SUSPENSION + vérification IBAN auprès des banques
+
+[Q6] Spéculateur confirmé (client_48)
+  Faits : revente_rapide_marquee(client_48). plus_value_excessive(client_48).
+          acquisition_recente(client_48).
+  Requête : query(speculateur_confirme(client_48)).
+  Calcul  : P = P(comportement_speculateur) × P(speculateur_actif) = 0.75 × 0.70 ≈ 0.525
+  Résultat  : Probabilité = 0.5250
+  Criticité : MOYEN (0.30–0.60)
+  Action    : SURVEILLANCE + taxation plus-value
+
+[Q7] Réseau familial suspect (fantome_49)
+  Faits : lien_familial(fantome_49, tuteur_49). possede(fantome_49, p49_1).
+          possede(tuteur_49, p49_2).
+  Requête : query(reseau_familial_suspect(fantome_49)).
+  Règle déclenchée : reseau_familial_suspect (poids = 0.65)
+  Résultat  : Probabilité = 0.6500
+  Criticité : ÉLEVÉ (0.60–0.80)
+  Action    : AUDIT PATRIMONIAL + vérification identité
+
+---------------------------------------------------------------------
+TABLEAU DE SYNTHÈSE — NIVEAUX DE RISQUE
+
+| Dossier / Acteurs         | Fraude Suspectée           | Probabilité | Criticité |
+|---------------------------|----------------------------|-------------|-----------|
+| kofi_46 → ama_46          | Prête-nom (téléphone)      | 0.85        | CRITIQUE  |
+| suspect_a50/suspect_b50   | Prête-nom (IBAN)           | 0.80        | ÉLEVÉ     |
+| fantome_49                | Réseau familial            | 0.65        | ÉLEVÉ     |
+| fantome_49 → tuteur_49    | Prête-nom (adresse)        | 0.70        | ÉLEVÉ     |
+| client_48 / dossier_48    | Fraude systémique composite| 0.49        | MOYEN     |
+| client_48                 | Spéculateur confirmé       | 0.53        | MOYEN     |
+| dossier_47                | Fraude administrative      | 0.12        | FAIBLE    |
+
+---------------------------------------------------------------------
+Fin de l'audit d'incertitude — LandGuard ProbLog Engine
+=====================================================================
